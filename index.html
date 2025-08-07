@@ -1,0 +1,33 @@
+<html lang="es">
+<head>
+<title>Registro de produccion de ladrillos </title>
+</head>
+<body bgcolor="cream">
+<center><style="font-family:verdana;font-size:20px"><h1>Formulario de produccion de ladrillos reciclados </h1> </center>
+<center>
+<form method="get">
+<p> Fecha de produccion: <input type="date" id="fecha" name="fecha" required> 
+
+<p> Cantidad de ladrillos:<input type="number" id="cantidad" name="cantidad" min="1" required> </p>
+
+<p>Tipo de plastico:
+<select id="tipo_plastico" name="tipo_plastico"required>
+<option value=""> seleccione </option>
+<option value="PET"> PET</option>
+<option value="HDPE"> HDPE</option>
+<option value="POLIPROPILENO"> POLIPROPILENO</option> </select> </p>
+
+<p>Peso del plastico(kg) <input type="number" id="peso" step="0,1" min="0" required> </p>
+
+<p> Color de ladrillos <input type="text" id="color" name="color" required> 
+
+<p>Responsable:<input type="text" id="responsable" name="responsable" required> </p>
+
+<p>Costo aproximado ($):<input type="number" id="costo" name="costo" step="0.01" min="0" required> </p>
+
+<p>Observaciones <textarea id="observaciones" name="observaciones" rows="4" cols="50"> </textarea> </p>
+<button type="submit"> <h3> Enviar </h3> </button>
+</form>
+</center>
+</body>
+</html>
